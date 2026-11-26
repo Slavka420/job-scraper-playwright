@@ -1,0 +1,6 @@
+jobs.db
+jobs.csv
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
