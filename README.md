@@ -2,6 +2,8 @@
 
 A Python + Playwright scraper that collects every job posting from a careers page, stores them in SQLite and tells you **what is new since the last run**. I built it to follow open positions across a group of tech companies during my own job search.
 
+It grew into a larger project: [Lithuanian IT job ads in SQL](https://github.com/Slavka420/lithuanian-it-job-market).
+
 ```
 $ python scraper.py --keywords junior,intern,ai
 Clicked 'Load more' 1 times, found 232 job cards.
@@ -11,7 +13,7 @@ By company: Nord Security 97, Source 76, Surfshark 35, CyberCare 9, nexos.ai 8, 
 By level:   senior 114, unknown 63, lead 34, mid 13, junior 8
 ```
 
-A full run (232 postings) takes about 15 seconds.
+The run above is from 26 November 2026. It took about 15 seconds.
 
 ## What it does
 
